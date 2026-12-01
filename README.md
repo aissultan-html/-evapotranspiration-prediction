@@ -13,3 +13,9 @@ The submitted report gives degree-two test R² = 0.9882 and RMSE = 0.2746 mm/day
 Nonlinear terms can capture weather relationships, but correlated predictors and numerical instability require careful validation.
 ## Reproduction
 Run the Python analysis after installing numpy, pandas, requests, matplotlib, statsmodels and scikit-learn. Use the archived CSV as weather_raw.csv or retrieve the API data. External data availability and numerical results have not been revalidated.
+
+## Key figure
+
+![Key project figure](figures/weather.png)
+
+The figure is from the prepared portfolio materials. See the analysis source for reproduction.
